@@ -1,7 +1,7 @@
 ## 1. Auth API
 ### 1.1. 가입
 ```http
-POST user/signup
+POST api/user/signup
 ```
 
 * Request
@@ -24,7 +24,7 @@ FAIL { "code" : 400, "message" : "Fail" }
 
 ### 1.2. 로그인
 ```http
-POST user/login
+POST api/user/login
 ```
 
 * Request
