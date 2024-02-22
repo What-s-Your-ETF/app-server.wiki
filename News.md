@@ -17,10 +17,10 @@ POST api/news/getnews
 SUCCESS {
     "sk": [
         {
-            "press": "지디넷코리아언론사",
-            "title": "\"뇌졸중 진단 시간 줄어들까\"…식약처도 인정한 SK C&C AI 솔루션은?",
-            "url": "https://zdnet.co.kr/view/?no=20240222154513",
-            "dsc": "SK C&C가 식품의약품안전처로부터 뇌경색 진단 AI솔루션으로 기술력을 인정 받으며 디지털 헬스케어 솔루션 시장에서 두각을 나타내고 있다. SK C&C는 최근 '메디컬인사이트플러스 뇌경색(Medical Insight+ Brain Infarct)'이 식약처로부터 3등급 의료기기 품목 허가를 받았다고 22일 밝혔다. 이는 지난 2021년 SK...",
+            "press": "지디넷코리아언론사",                                            // 언론사
+            "title": "\"뇌졸중 진단 시간 줄어들까\"…식약처도 인정한 SK C&C AI 솔루션은?",    // 제목
+            "url": "https://zdnet.co.kr/view/?no=20240222154513",                // url 링크
+            "dsc": "SK C&C가 식품의약품안전처로부터 뇌경색 진단 AI솔루션으로 기술력을 인정 받으며 디지털 헬스케어 솔루션 시장에서 두각을 나타내고 있다. SK C&C는 최근 '메디컬인사이트플러스 뇌경색(Medical Insight+ Brain Infarct)'이 식약처로부터 3등급 의료기기 품목 허가를 받았다고 22일 밝혔다. 이는 지난 2021년 SK...",     // 본문 요약
             "imgUrl": "https://search.pstatic.net/common/?src=https%3A%2F%2Fimgnews.pstatic.net%2Fimage%2Forigin%2F092%2F2024%2F02%2F22%2F2322216.jpg&type=f200_200&expire=2&refresh=true"
         },  .....  // 총 10개
 
