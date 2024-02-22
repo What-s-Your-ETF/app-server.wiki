@@ -1,4 +1,4 @@
-## 1. Auth API
+## 1. User API
 ### 1.1. 가입
 ```http
 POST api/user/signup
