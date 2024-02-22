@@ -7,7 +7,7 @@ POST api/news/getnews
 * Request
 ```json
 {
-"keyword" : ["삼성전자", "LG", "SK"],          // 검색어 키워드. Ex) 기업명. 시간남으면 관련 키워드까지
+"keyword" : ["삼성전자", "LG", "SK"],          // 검색어 키워드. Ex) 기업명. ETF 구성 종목 배열로
 "day" : "2024.01.01",         //  검색할 날짜. Ex) YYYY.MM.DD 형식.
 }
 ```
