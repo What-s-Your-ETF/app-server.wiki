@@ -49,6 +49,7 @@ FAIL { "code" : 400, "message" : "Fail" }
 ```
 
 
+
 ## 2. User API  (카카오 회원)
 ### 2.1. 가입 & 회원가입
 ```http
