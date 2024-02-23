@@ -1,4 +1,4 @@
-## 1. User API
+## 1. User API  (기존 회원)
 ### 1.1. 가입
 ```http
 POST api/user/signup
@@ -49,3 +49,20 @@ FAIL { "code" : 400, "message" : "Fail" }
 ```
 
 
+## 2. User API  (카카오 회원)
+### 2.1. 가입 & 회원가입
+```http
+GET api/kakao
+```
+
+* Request
+```json
+
+```
+
+* Response
+```json
+SUCCESS {"email":"wwy00@naver.com","name":"신의진","nickname":"신의진"}
+```
+```json
+FAIL { 'Authentication failed' }
