@@ -70,13 +70,9 @@ SUCCESS
   "nickname":"신의진", 
   "authToken" : {kakao token 값}
   "redirect_url": "http://localhost:3001/admin/dashboard"}    
-  // ++ 토큰을 쿠키에 설정해뒀으니, 따로 설정할 필요 x. 검증시에도 쿠키로 토큰 교환.
 ```
 ```json
    
-FAIL 
-{ message : "Error. Please to check logic" }   //  카카오 인증 실패일때
-{ 
-  "message" : "signup member", 
-  "redirect_url" : "http://localhost:3001/admin/login" };   
-  // 카카오 외의 가입회원(페이지로 직접 회원 가입한 경우) 일때
+FAIL      // 서버에서 적접 브라우저 컨트롤. 
+  alert("서버 에러 입니다. 문의 부탁드립니다.");        // 에러상황.
+  alert("다른 방식으로 가입하셨습니다. 로그인을 확인해주세요.");       // 카카오 외의 가입회원(페이지로 직접 회원 가입한 경우) 일때
