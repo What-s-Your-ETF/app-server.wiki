@@ -64,7 +64,8 @@ GET api/kakao
 * Response
 ```json
 SUCCESS 
-{ "email":"wwy00@naver.com",
+{ "message" : "success",
+  "email":"wwy00@naver.com",
   "name":"신의진",
   "nickname":"신의진", 
   "redirect_url": "http://localhost:3001/admin/dashboard"}    
