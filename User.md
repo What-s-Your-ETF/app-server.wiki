@@ -68,6 +68,7 @@ SUCCESS
   "email":"wwy00@naver.com",
   "name":"신의진",
   "nickname":"신의진", 
+  "authToken" : {kakao token 값}
   "redirect_url": "http://localhost:3001/admin/dashboard"}    
   // ++ 토큰을 쿠키에 설정해뒀으니, 따로 설정할 필요 x. 검증시에도 쿠키로 토큰 교환.
 ```
