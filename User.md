@@ -63,7 +63,10 @@ GET api/kakao
 
 * Response
 ```json
-SUCCESS {"email":"wwy00@naver.com","name":"신의진","nickname":"신의진"}
+SUCCESS {"email":"wwy00@naver.com","name":"신의진","nickname":"신의진", redirect_url : "http://localhost:3001/admin/dashboard"}    
+// ++ 토큰을 쿠키에 설정해뒀으니, 따로 설정할 필요 x. 검증시에도 쿠키로 토큰 교환.
 ```
 ```json
-FAIL { 'Authentication failed' }
+   
+FAIL { message : "Error. Please to check logic" }   //  카카오 인증 실패일때
+     { message : "signup member", redirect_url : "http://localhost:3001/admin/login" };   // 카카오 외의 가입회원(페이지로 직접 회원 가입한 경우) 일때
