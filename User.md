@@ -48,6 +48,22 @@ SUCCESS { "code" : 201,
 FAIL { "code" : 400, "message" : "Fail" }
 ```
 
+### 1.3. 로그아웃
+```http
+POST api/user/logout
+```
+
+* Request
+
+* Response
+```json
+SUCCESS { "code" : 200, 
+        {"message" : "success"} }
+```
+```json
+FAIL { "code" : 400, "message" : "fail" }
+```
+
 
 
 ## 2. User API  (카카오 회원)
