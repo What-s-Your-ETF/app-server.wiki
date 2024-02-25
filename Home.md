@@ -1,1 +1,3 @@
-Welcome to the app-server wiki!
+# API 명세
+
+## 사이드바에서 API 명세를 확인할 수 있습니다
