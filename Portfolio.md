@@ -1,4 +1,4 @@
-## 1. Portfolio API
+## Portfolio API
 > 해당 API는 토큰 기반 인증 필요 (아래 참고)
 * Request Header
 ```header
@@ -7,7 +7,7 @@ or
 Cookie: <cookie>
 ```
 
-### 1.1. 포트폴리오 생성
+### 1. 포트폴리오 생성
 ```http
 POST /api/portfolios
 ```
@@ -63,7 +63,7 @@ SUCCESS
 }
 ```
 
-### 1.2. 유저의 모든 포트폴리오 조회
+### 2. 유저의 모든 포트폴리오 조회
 ```http
 GET /api/portfolios
 ```
@@ -106,7 +106,7 @@ SUCCESS
 ]
 ```
 
-### 1.3. 유저의 포트폴리오 조회 (by portfolidId)
+### 3. 유저의 포트폴리오 조회 (by portfolidId)
 ```http
 GET /api/portfolios/{porfolioId}
 ```
