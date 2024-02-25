@@ -1,5 +1,5 @@
-## 1. News API
-### 1.1. 기사 가져오기
+## News API
+### 1. 기사 가져오기
 ```http
 POST api/news/getnews
 ```
