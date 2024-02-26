@@ -35,6 +35,7 @@ SUCCESS
     stockItems: [
         {
             item: "65d4857362d0c49dc9cd20d9",
+            name: "하이트진로",
             weight: {
                 "$numberDecimal": "0.3",
             },
@@ -77,6 +78,7 @@ SUCCESS
     stockItems: [
         {
             item: "65d4857362d0c49dc9cd20d9",
+            name: "하이트진로",
             weight: {
                 "$numberDecimal": "0.3",
             },
