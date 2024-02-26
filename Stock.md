@@ -3,7 +3,7 @@
 ### 1. 테마별 시세 상위/하위 10개 종목 조회
 ```http
 GET /api/stocks/themes/rank?ordering={ordering}
-{ordering}: desc(상위), asc(하위)
+(ordering: desc(상위), asc(하위))
 ```
 
 * Response
