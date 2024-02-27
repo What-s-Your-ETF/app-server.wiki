@@ -81,7 +81,6 @@ GET /api/stocks?page=1&limit=10&isKospi200=true
 * Response
 ```json
 SUCCESS 
-```
 {
     "docs": [
         {
