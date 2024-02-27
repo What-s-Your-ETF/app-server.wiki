@@ -73,3 +73,107 @@ SUCCESS
 ]
 ```
 
+### 2. 종목 조회
+```http
+GET /api/stocks?page=1&limit=10&isKospi200=true
+```
+
+* Response
+```json
+SUCCESS 
+```
+{
+    "docs": [
+        {
+            "_id": "65dd38510807af6ff77cac45",
+            "code": "006360",
+            "name": "GS건설",
+            "market": "kospi",
+            "isKospi200": true,
+            "__v": 0
+        },
+        {
+            "_id": "65dd38510807af6ff77cac3b",
+            "code": "383220",
+            "name": "F&F",
+            "market": "kospi",
+            "isKospi200": true,
+            "__v": 0
+        },
+        {
+            "_id": "65dd38510807af6ff77cac41",
+            "code": "078930",
+            "name": "GS",
+            "market": "kospi",
+            "isKospi200": true,
+            "__v": 0
+        },
+        {
+            "_id": "65dd38510807af6ff77cac47",
+            "code": "007070",
+            "name": "GS리테일",
+            "market": "kospi",
+            "isKospi200": true,
+            "__v": 0
+        },
+        {
+            "_id": "65dd38510807af6ff77cac6b",
+            "code": "011200",
+            "name": "HMM",
+            "market": "kospi",
+            "isKospi200": true,
+            "__v": 0
+        },
+        {
+            "_id": "65dd38520807af6ff77cac8f",
+            "code": "003620",
+            "name": "KG모빌리티",
+            "market": "kospi",
+            "isKospi200": true,
+            "__v": 0
+        },
+        {
+            "_id": "65dd38510807af6ff77cac73",
+            "code": "175330",
+            "name": "JB금융지주",
+            "market": "kospi",
+            "isKospi200": true,
+            "__v": 0
+        },
+        {
+            "_id": "65dd38520807af6ff77cac89",
+            "code": "105560",
+            "name": "KB금융",
+            "market": "kospi",
+            "isKospi200": true,
+            "__v": 0
+        },
+        {
+            "_id": "65dd38510807af6ff77cac5f",
+            "code": "329180",
+            "name": "HD현대중공업",
+            "market": "kospi",
+            "isKospi200": true,
+            "__v": 0
+        },
+        {
+            "_id": "65dd38510807af6ff77cac5d",
+            "code": "267260",
+            "name": "HD현대일렉트릭",
+            "market": "kospi",
+            "isKospi200": true,
+            "__v": 0
+        }
+    ],
+    "totalDocs": 200,
+    "limit": 10,
+    "totalPages": 20,
+    "page": 2,
+    "pagingCounter": 11,
+    "hasPrevPage": true,
+    "hasNextPage": true,
+    "prevPage": 1,
+    "nextPage": 3
+}
+```
+
