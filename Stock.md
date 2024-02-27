@@ -75,7 +75,7 @@ SUCCESS
 
 ### 2. 종목 조회
 ```http
-GET /api/stocks?page=1&limit=10&isKospi200=true
+GET /api/stocks?page=1&limit=10&isKospi200=true?name={name}
 ```
 
 * Response
