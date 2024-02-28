@@ -209,7 +209,9 @@ SUCCESS
 [
     {
         "stockItem": {
-            "_id": "65dd38510807af6ff77cabf7"
+            "_id": "65dd38510807af6ff77cabf7",
+            "code": "282330",
+            "name": "BGF리테일"
         },
         "endPrice": 185100,
         "returnTrend": [
@@ -233,7 +235,9 @@ SUCCESS
     },
     {
         "stockItem": {
-            "_id": "65dd38510807af6ff77cac0f"
+            "_id": "65dd38510807af6ff77cac0f",
+            "code": "097950",
+            "name": "CJ제일제당"
         },
         "endPrice": 344000,
         "returnTrend": [
@@ -257,7 +261,9 @@ SUCCESS
     },
     {
         "stockItem": {
-            "_id": "65dd38510807af6ff77cac05"
+            "_id": "65dd38510807af6ff77cac05",
+            "code": "000120",
+            "name": "CJ대한통운"
         },
         "endPrice": 90100,
         "returnTrend": [
@@ -281,7 +287,9 @@ SUCCESS
     },
     {
         "stockItem": {
-            "_id": "65dd38510807af6ff77cabf9"
+            "_id": "65dd38510807af6ff77cabf9",
+            "code": "138930",
+            "name": "BNK금융지주"
         },
         "endPrice": 7080,
         "returnTrend": [
@@ -305,7 +313,9 @@ SUCCESS
     },
     {
         "stockItem": {
-            "_id": "65dd38510807af6ff77cac1b"
+            "_id": "65dd38510807af6ff77cac1b",
+            "code": "000990",
+            "name": "DB하이텍"
         },
         "endPrice": 44950,
         "returnTrend": [
@@ -329,7 +339,9 @@ SUCCESS
     },
     {
         "stockItem": {
-            "_id": "65dd38510807af6ff77cac1d"
+            "_id": "65dd38510807af6ff77cac1d",
+            "code": "139130",
+            "name": "DGB금융지주"
         },
         "endPrice": 7790,
         "returnTrend": [
@@ -353,7 +365,9 @@ SUCCESS
     },
     {
         "stockItem": {
-            "_id": "65dd38510807af6ff77cac19"
+            "_id": "65dd38510807af6ff77cac19",
+            "code": "005830",
+            "name": "DB손해보험"
         },
         "endPrice": 67200,
         "returnTrend": [
@@ -377,7 +391,9 @@ SUCCESS
     },
     {
         "stockItem": {
-            "_id": "65dd38510807af6ff77cac25"
+            "_id": "65dd38510807af6ff77cac25",
+            "code": "001040",
+            "name": "CJ"
         },
         "endPrice": 82900,
         "returnTrend": [
@@ -401,7 +417,9 @@ SUCCESS
     },
     {
         "stockItem": {
-            "_id": "65dd38510807af6ff77cac53"
+            "_id": "65dd38510807af6ff77cac53",
+            "code": "267250",
+            "name": "HD현대"
         },
         "endPrice": 61300,
         "returnTrend": [
@@ -425,7 +443,9 @@ SUCCESS
     },
     {
         "stockItem": {
-            "_id": "65dd38510807af6ff77cac39"
+            "_id": "65dd38510807af6ff77cac39",
+            "code": "114090",
+            "name": "GKL"
         },
         "endPrice": 20300,
         "returnTrend": [
